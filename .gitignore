@@ -1,0 +1,20 @@
+# 运行日志与打包产物
+*.log
+*.log.1
+*.zip
+
+# 车机端跑出来的原始快照 / 视频包（体积大且含原厂资源，不随仓库分发）
+*.bin
+raw/
+movies/
+
+# 部署时生成的备份
+*.bak-*
+*.new
+*.tmp
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
